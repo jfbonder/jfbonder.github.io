@@ -25,7 +25,7 @@ GitHub Pages, from the `main` branch, root folder (Settings → Pages → Deploy
 
 ## Related repositories
 
-Course material: [analisis1](https://github.com/jfbonder/analisis1), [imc](https://github.com/jfbonder/imc), [transporte-optimo](https://github.com/jfbonder/transporte-optimo), [fundamentos-aprendizaje-profundo](https://github.com/jfbonder/fundamentos-aprendizaje-profundo). Research code: [pxlaplace](https://github.com/jfbonder/pxlaplace), [PINN-eigenvalues-v2](https://github.com/jfbonder/PINN-eigenvalues-v2), [universe25-abm](https://github.com/jfbonder/universe25-abm).
+Course material: [analisis1](https://github.com/jfbonder/analisis1), [imc](https://github.com/jfbonder/imc), [transporte-optimo](https://github.com/jfbonder/transporte-optimo), [fundamentos-aprendizaje-profundo](https://github.com/jfbonder/fundamentos-aprendizaje-profundo). Research code: [pxlaplace](https://github.com/jfbonder/pxlaplace), [PINN-eigenvalues-v2](https://github.com/jfbonder/PINN-eigenvalues-v2), [universe25-minimal-rules](https://github.com/jfbonder/universe25-minimal-rules).
 
 ## License
 
